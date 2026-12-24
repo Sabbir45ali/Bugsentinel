@@ -1,0 +1,21 @@
+{
+  "name": "bugsentinel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Guarding every website, one test at a time - All-in-one QA automation platform",
+  "author": "Sabbir Ali",
+  "license": "MIT",
+  "workspaces": [
+    "client",
+    "server",
+    "runner",
+    "shared"
+  ],
+  "scripts": {
+    "dev:client": "npm run dev -w client",
+    "dev:server": "npm run dev -w server",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  }
+}
