@@ -2,6 +2,7 @@ import express from "express";
 import cors from "cors";
 import helmet from "helmet";
 import healthRouter from "./routes/health.js";
+import authRouter from "./routes/auth.js";
 import { notFound, errorHandler } from "./middleware/errorHandler.js";
 
 export function createApp() {
@@ -12,6 +13,7 @@ export function createApp() {
   app.use(express.json({ limit: "1mb" }));
 
   app.use("/api/health", healthRouter);
+  app.use("/api/auth", authRouter);
 
   app.use(notFound);
   app.use(errorHandler);
