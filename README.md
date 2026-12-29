@@ -87,8 +87,8 @@ cd bugsentinel
 
 ## 🗺️ Roadmap
 - [x] Phase 0 – Documentation
-- [ ] Phase 1 – Project Setup
-- [ ] Phase 2 – Core Backend & Frontend
+- [X] Phase 1 – Project Setup
+- [X] Phase 2 – Core Backend & Frontend
 - [ ] Phase 3 – Automation Engine (TestPilot, Studio, Self-healing)
 - [ ] Phase 4 – BugHunter
 - [ ] Phase 5 – Visual Testing & Reports
